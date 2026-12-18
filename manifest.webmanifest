@@ -1,0 +1,18 @@
+{
+  "name": "Stronger 57 \u2014 Training Tracker",
+  "short_name": "Stronger 57",
+  "description": "Strength, running and recovery tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d120f",
+  "theme_color": "#101411",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
